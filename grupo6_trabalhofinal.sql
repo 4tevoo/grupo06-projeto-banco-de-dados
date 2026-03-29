@@ -37,7 +37,7 @@ CREATE TABLE consulta(
 	id_dentista INT NOT NULL,
 	data_consulta TIMESTAMP NOT NULL,
 	status VARCHAR(20) NOT NULL,
-	descricao_atendimento TEXT,   -- 67
+	descricao_atendimento TEXT, 
 	prescricao TEXT DEFAULT NULL,  
 	
 	FOREIGN KEY(id_paciente) REFERENCES paciente(id) ON DELETE RESTRICT,
